@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+body{
+  width: 100vw;
+  height: 100vh;
+  background-color: #101010;
+
+}
+header{
+  width: 100vw;
+  height: 10vh;
+}
+h1{
+  color: #fff;
+}
+h3{
+  color: #e1e1e1;
+}
+main{
+  width: 100vw;
+  height: 90vh;
+}
+.canvas-container {
+  text-align: center;
+  border: 8px solid;
+  border-radius: 25px;
+  border-image-source: linear-gradient(to right, red, orange, yellow, green, blue, purple, pink);
+  border-image-slice: 1;
+}
